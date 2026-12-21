@@ -8,11 +8,11 @@
   <name>Melissa Draper</name>
   <user>elky</user>
   <email>melissa@meldraweb.com</email>
-  <active>yes</active>
+  <active>no</active>
  </lead>
- <date>2026-02-07</date>
+ <date>2026-12-21</date>
  <version>
-  <release>0.3.0</release>
+  <release>0.3.1</release>
   <api>0.3.0</api>
  </version>
  <stability>
@@ -21,7 +21,7 @@
  </stability>
  <license uri="http://www.opensource.org/licenses/mit-license.html">MIT License</license>
  <notes>
-Bump PHP minimum to 7.1
+* PR #3: silence dns errors
  </notes>
  <contents>
   <dir baseinstalldir="/" name="/">
@@ -100,6 +100,21 @@ Avoid type errors in newer PHP
    <license uri="http://www.opensource.org/licenses/mit-license.html">MIT License</license>
    <notes>
 Bump PHP minimum to 7.1
+   </notes>
+  </release>
+  <release>
+   <version>
+    <release>0.3.1</release>
+    <api>0.3.0</api>
+   </version>
+   <stability>
+    <release>alpha</release>
+    <api>alpha</api>
+   </stability>
+   <date>2026-12-21</date>
+   <license uri="http://www.opensource.org/licenses/mit-license.html">MIT License</license>
+   <notes>
+* PR #3: silence dns errors
    </notes>
   </release>
  </changelog>
