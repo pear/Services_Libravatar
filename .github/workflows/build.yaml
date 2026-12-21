@@ -26,15 +26,5 @@ jobs:
         php-version: ${{ matrix.php-versions }}
         coverage: none
         ini-values: post_max_size=256M, max_execution_time=180
-    - run: sudo pear list
-    - run: sudo pear channel-update pear.php.net
-    - run: sudo pear upgrade --force pear/pear
-    - run: sudo pear list
-    - run: sudo pear install --force package.xml
-    - run: sudo pear list
-    - run: sudo pear package
-    - run: sudo pear package-validate
-    - run: sudo pear install --force *.tgz
-    - run: sudo pear list
     - run: composer install
     - run: ./vendor/bin/phpunit tests
